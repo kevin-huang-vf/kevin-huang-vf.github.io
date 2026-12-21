@@ -4,6 +4,7 @@ date: 2026-12-16
 description: "A first post to test the layout: a chart, a folded code block, and the Code & data section at the bottom."
 topic: Stat theory
 type: Sticky note
+draft: true   # placeholder post, hidden from the site
 ---
 
 This is a placeholder post so the site has something to show. Replace or delete it once the
